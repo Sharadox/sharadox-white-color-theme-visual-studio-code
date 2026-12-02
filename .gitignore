@@ -1,0 +1,4 @@
+node_modules/
+*.vsix
+# Agent-only files (credentials and notes); never committed.
+artificial-intelligence/
