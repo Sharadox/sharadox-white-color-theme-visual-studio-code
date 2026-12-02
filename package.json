@@ -1,0 +1,48 @@
+{
+	"publisher": "Sharadox",
+	"name": "sharadox-white-color-theme-visual-studio-code",
+	"version": "1.0.0",
+	"license": "SEE LICENSE IN LICENCA.md",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Sharadox/sharadox-white-color-theme-visual-studio-code.git"
+	},
+	"engines": {
+		"vscode": "^1.136.0"
+	},
+	"displayName": "Sharadox White · Minimalist Light Theme for Visual Studio Code",
+	"description": "Minimalist light color theme. Simple. Minimal. Clean.",
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"Sharadox",
+		"White",
+		"Light",
+		"Color",
+		"Theme",
+		"Style",
+		"Minimalist",
+		"Simple",
+		"Minimal",
+		"Clean",
+		"Monochrome"
+	],
+	"icon": "./source/sharadox/graphic/interface/display/icon/1x1/ratio/dimension/128x128/pixel/dimension/white/light/color/style/index.png",
+	"galleryBanner": {
+		"color": "#FFFFFF",
+		"theme": "light"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Sharadox White",
+				"uiTheme": "vs",
+				"path": "./source/sharadox/graphic/interface/visual/studio/code/white/light/color/style/index.json"
+			}
+		]
+	},
+	"devDependencies": {
+		"@vscode/vsce": "4.1.1"
+	}
+}

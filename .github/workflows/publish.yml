@@ -1,0 +1,50 @@
+# Publishes the extension to the Visual Studio Marketplace from index only, with Marketplace Trusted Publishing (no
+# token: the "Release workflow White" policy of the Sharadox publisher trusts this workflow file). A version is published once:
+# if the tag v<version> already exists, nothing happens, so every release is a version bump merged into index.
+name: Publish
+on:
+  push:
+    branches: [index]
+concurrency: { group: "${{ github.workflow }}", cancel-in-progress: false }
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  publish:
+    name: Publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Check whether this version is already published
+        id: version
+        run: |
+          version="$(node -p 'require("./package.json").version')"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if git ls-remote --exit-code --tags origin "refs/tags/v$version" > /dev/null; then
+            echo "new=no" >> "$GITHUB_OUTPUT"
+            echo "v$version is already published."
+          else
+            echo "new=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Run the repository checks
+        if: steps.version.outputs.new == 'yes'
+        run: test/index.sh
+      - name: Publish to the Visual Studio Marketplace
+        if: steps.version.outputs.new == 'yes'
+        run: |
+          npx --no-install vsce package --out extension.vsix
+          npx --no-install vsce publish --oidc --packagePath extension.vsix
+      - name: Tag and release
+        if: steps.version.outputs.new == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          mv extension.vsix "sharadox-white-color-theme-visual-studio-code-$VERSION.vsix"
+          gh release create "v$VERSION" "sharadox-white-color-theme-visual-studio-code-$VERSION.vsix" \
+            --target "$GITHUB_SHA" --title "v$VERSION" --notes "See CHANGELOG.md."
