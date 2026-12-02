@@ -45,7 +45,7 @@
 		"button.foreground": "#FFFFFF",
 		"button.background": "#000000",
 		"button.border": "#00000000",
-		"button.separator": "#00000026",
+		"button.separator": "#FFFFFF26",
 		"button.hoverBackground": "#000000",
 		"button.secondaryForeground": "#000000",
 		"button.secondaryBackground": "#00000000",

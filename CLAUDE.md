@@ -21,7 +21,7 @@ Sharadox White, the user's minimalist light color theme for VS Code, published o
 ## Palette (mirror of Black)
 - Highlights, borders, selections and find matches: black at 15% (`#00000026`), in the editor and the terminal.
 - Floating surfaces (menus, command palette, widgets, notifications): white at 85% (`#FFFFFFD9`). Pages stay opaque
-  `#FFFFFF`. The button separator is black at 15% (`#00000026`), as in the original theme (user check 2026-12-02).
+  `#FFFFFF`. The button separator is white at 15% (`#FFFFFF26`) on the black buttons (the original dark value was a leftover; user-checked 2026-12-02).
 - Text `#000000`; secondary text and icons `#5E5E5E` (mirror of Black's `#A1A1A1`).
 - No custom colors: the few colored values (gutter marks, inline chat diff) and the syntax token colors (Light+) are as
   in the original theme, on purpose.
