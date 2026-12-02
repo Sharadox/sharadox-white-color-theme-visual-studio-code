@@ -2,7 +2,7 @@
 
 Sharadox White is [Sharadox](https://sharadox.com)'s default light color style. This is its Visual Studio Code implementation.
 
-Its dark version, [Sharadox Black](https://github.com/Sharadox/sharadox-black-color-theme-visual-studio-code), is also available.
+Its dark version, [Sharadox Black](https://marketplace.visualstudio.com/items?itemName=Sharadox.sharadox-black-color-theme-visual-studio-code), is also available.
 
 ## License
 
