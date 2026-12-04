@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 · 2026-12-04
+
+- Licensed under the Sharadox Open Source License, version 0.1.0.
+
 ## 1.0.1 · 2026-12-02
 
 - The README links to Sharadox Black on the Visual Studio Marketplace, to install it, instead of its GitHub repository.
