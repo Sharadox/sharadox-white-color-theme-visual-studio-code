@@ -2,7 +2,7 @@
 
 Sharadox White, the user's minimalist light color theme for VS Code, published on the Visual Studio Marketplace as
 `Sharadox.sharadox-white-color-theme-visual-studio-code`. Repo: `github.com/Sharadox/sharadox-white-color-theme-visual-studio-code`
-(public, Sharadox Verifiable Source License 0.1.0). It mirrors Sharadox Black
+(public, Sharadox Open Source License 0.1.0). It mirrors Sharadox Black
 (`Sharadox/sharadox-black-color-theme-visual-studio-code`, the original): same keys, black and white swapped.
 
 ## Rules

@@ -1,89 +1,76 @@
-# Sharadox Verifiable Source License
+# Sharadox Open Source License
 
 Version 0.1.0
 
 This is an informative English translation. The Portuguese text (`LICENCA.md`) is the only original and binding text of this license; if the two differ, the Portuguese text prevails.
 
-This license makes the source code of the Work public so that anyone can read and verify it. **It is not an open source license:** it does not allow copying, modifying, distributing or using the Work beyond what it provides. All rights not expressly granted are reserved.
-
 ## 1. Definitions
 
 For the purposes of this license:
 
-1. **"Work"** — the computer program, its documentation, design, text, images and any other content made available by the Licensor under this license, in source code or in any other form.
+1. **"Work"** — the computer program, its documentation and any other content made available by the Licensor under this license, in source code or in any other form.
 2. **"Licensor"** — the copyright holder identified in the copyright notice that accompanies the Work.
-3. **"Licensee"** — any natural or legal person accessing the Work under this license.
-4. **"Verification"** — reading, analyzing and studying the Work to understand how it works, to assess its quality, security, privacy and legal compliance, or to confirm that it matches what the Licensor makes available to the public.
+3. **"Licensee"** — any natural or legal person exercising the rights granted by this license.
+4. **"Derivative Work"** — any work based on or incorporating the Work, in whole or in part, with or without modifications, including translations, adaptations and programs that integrate it.
 5. **"Notice"** — the Licensor's copyright notice and the statement that the Work is licensed under this license, including its version.
 
-## 2. Rights granted
+## 2. Grant of rights
 
-The Licensor grants the Licensee a worldwide, royalty-free, non-exclusive, non-transferable license, revocable under clause 6, solely to:
+1. Under this license, the Licensor grants the Licensee a worldwide, royalty-free, non-exclusive license, for the whole term of copyright protection, to:
+   1. use the Work for any purpose, including commercial purposes;
+   2. reproduce the Work, in whole or in part, by any means and in any form;
+   3. modify, translate, adapt and transform the Work and create Derivative Works;
+   4. distribute, publish, communicate to the public, make available, sell and sublicense the Work and Derivative Works.
+2. To the extent the Licensor holds patents necessarily infringed by the Work as made available by it, the Licensor also grants the Licensee, on the same terms, a license to use those patents in exercising the rights in the previous paragraph.
+3. This license does not transfer ownership of any rights, which remain with the Licensor.
 
-1. access and read the Work where the Licensor publishes it;
-2. make the temporary reproductions and local copies strictly necessary for Verification, including compiling and running the Work on their own equipment for that purpose only;
-3. quote short excerpts of the Work, citing the source and the Notice, for criticism, commentary, teaching, research or vulnerability reporting, within the limits of article 75 of the Portuguese Code of Copyright and Related Rights;
-4. report errors and security vulnerabilities found to the Licensor.
+## 3. Conditions
 
-## 3. Prohibited acts
+The exercise of the rights granted is subject to the following conditions:
 
-Unless the Licensor gives prior written permission, and without prejudice to clause 4, it is prohibited to:
+1. Every copy of the Work, or of substantial parts of it, and every distributed Derivative Work must include the Notice and a copy of this license or a stable link to its text.
+2. Anyone distributing a modified version of the Work must state visibly that it has been modified and may not present it as the Licensor's original version.
+3. The Licensee may license their own modifications under other terms, provided the part of the Work included in them remains subject to the conditions of this license.
 
-1. reproduce the Work, in whole or in part, beyond what clause 2 allows;
-2. modify, translate, adapt or transform the Work, or create derivative works from it;
-3. distribute, publish, communicate to the public, make available, sell, rent, lend or sublicense the Work or parts of it;
-4. use the Work, or parts of it, in production, in one's own or third-party products or services, or for any commercial purpose;
-5. use the Work to train, fine-tune or evaluate artificial intelligence or machine learning systems, or include it in datasets intended for that purpose;
-6. remove or alter the Notice or any authorship information.
+## 4. Names and trademarks
 
-## 4. Statutory rights not affected
+This license grants no rights to the Licensor's name, trademarks, logos or other distinctive signs, including the name "Sharadox", except as strictly necessary to comply with the duty to include the Notice. Using them to promote or suggest the Licensor's endorsement of Derivative Works or of any products or services without prior written permission is prohibited.
 
-This license does not restrict acts that the law allows regardless of the rights holder's permission, in particular those in articles 6 and 7 of Decree-Law no. 252/94 of 20 October, and the free uses provided for in the Code of Copyright and Related Rights.
-
-## 5. Names, trademarks and design
-
-The Work includes the Licensor's name, trademarks, logos, visual identity and design, including the name "Sharadox". This license grants no rights to them, and using, imitating or reproducing them without prior written permission is prohibited.
-
-## 6. Termination
-
-1. The rights granted by this license terminate automatically if the Licensee breaches any of its conditions.
-2. The Licensor may also revoke this license for a specific Licensee by written notice, with immediate effect.
-3. On termination, the Licensee must delete all copies of the Work in their possession.
-
-## 7. Contributions
-
-If the Licensee sends the Licensor suggestions, fixes or other contributions to the Work, they grant the Licensor, free of charge, a worldwide, perpetual, irrevocable and non-exclusive license to use, reproduce, modify, distribute and sublicense them, as part of the Work or otherwise, and declare that they are entitled to grant that license.
-
-## 8. Disclaimer of warranties
+## 5. Disclaimer of warranties
 
 The Work is provided "as is" and "as available", without any warranty, express or implied, including in particular warranties of merchantability, fitness for a particular purpose, absence of errors or non-infringement of third-party rights, to the maximum extent permitted by applicable law.
 
-## 9. Limitation of liability
+## 6. Limitation of liability
 
-1. To the maximum extent permitted by applicable law, the Licensor is not liable for any damages, direct or indirect, including loss of profits, loss of data or business interruption, arising from access to or use of the Work under this license.
+1. To the maximum extent permitted by applicable law, the Licensor is not liable for any damages, direct or indirect, including loss of profits, loss of data or business interruption, arising from the use of or inability to use the Work, even if advised of the possibility of such damages.
 2. Nothing in this license excludes or limits the Licensor's liability where such exclusion or limitation is not permitted by law, in particular for acts committed with intent or gross negligence, under article 809 and article 800(2) of the Portuguese Civil Code, nor does it affect rights that the law mandatorily grants to consumers.
 
-## 10. Governing law and jurisdiction
+## 7. Termination
+
+1. The rights granted by this license terminate automatically if the Licensee breaches any of its conditions.
+2. The rights are reinstated if the breach is remedied within 30 days of the Licensee becoming aware of it, unless the Licensor has meanwhile objected in writing.
+3. Termination does not affect licenses validly granted by the Licensee to third parties who comply with this license.
+
+## 8. Governing law and jurisdiction
 
 1. This license is governed by Portuguese law, in particular the Code of Copyright and Related Rights, approved by Decree-Law no. 63/85 of 14 March, and Decree-Law no. 252/94 of 20 October on the legal protection of computer programs.
 2. The Judicial Court of the District of Faro has jurisdiction over any dispute arising from this license, without prejudice to applicable mandatory rules of jurisdiction, in particular those protecting consumers.
 
-## 11. License versions
+## 9. License versions
 
-The Licensor may publish new versions of this license, identified by a version number. The Work is subject to the version stated in the Notice.
+The Licensor may publish new versions of this license, identified by a version number. The Work is subject to the version stated in the Notice. If the Notice allows it, the Licensee may choose any later version.
 
-## 12. Final provisions
+## 10. Final provisions
 
 1. If any provision of this license is held invalid or unenforceable, the remaining provisions stay in force, and the affected provision shall be interpreted as closely as possible to its original intent.
 2. Failure to enforce any provision of this license at any time does not waive the right to enforce it later.
-3. For permission requests or notices under this license, contact the Licensor through the means given in the Notice or where the Work is published.
 
 ## How to apply this license
 
 Include in the Work a `LICENCA.md` file with the Portuguese text, this translation as `LICENSE.md`, and the following notice, filling in the year and holder:
 
 ```
-Direitos de autor © <ano> <titular>. Todos os direitos reservados.
-Código publicado ao abrigo da Licença Sharadox de Código Verificável, versão 0.1.0.
-https://github.com/Sharadox/sharadox-verifiable-source-license
+Direitos de autor © <ano> <titular>.
+Licenciado ao abrigo da Licença Sharadox de Código Aberto, versão 0.1.0.
+https://github.com/Sharadox/sharadox-open-source-license
 ```
