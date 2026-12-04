@@ -6,4 +6,4 @@ Its dark version, [Sharadox Black](https://marketplace.visualstudio.com/items?it
 
 ## License
 
-Copyright © 2026 Micael Pires (Sharadox). All rights reserved. Published under the [Sharadox Verifiable Source License](https://github.com/Sharadox/sharadox-verifiable-source-license), version 0.1.0: see [`LICENCA.md`](LICENCA.md) (binding, Portuguese), [`LICENSE.md`](LICENSE.md) (informative English translation) and [`NOTICE.md`](NOTICE.md).
+Copyright © 2026 Micael Pires (Sharadox). Licensed under the [Sharadox Open Source License](https://github.com/Sharadox/sharadox-open-source-license), version 0.1.0: see [`LICENCA.md`](LICENCA.md) (binding, Portuguese), [`LICENSE.md`](LICENSE.md) (informative English translation) and [`NOTICE.md`](NOTICE.md).

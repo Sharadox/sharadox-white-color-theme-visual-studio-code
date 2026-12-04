@@ -19,6 +19,7 @@ check() {
 for file in LICENCA.md LICENSE.md NOTICE.md README.md; do
 	check "$file exists" "$([ -s "$repository/$file" ] && echo yes || echo no)" yes
 done
+check "license" "$(head -1 "$repository/LICENCA.md") $(grep -c "Licença Sharadox de Código Aberto, versão 0.1.0" "$repository/NOTICE.md")" "# Licença Sharadox de Código Aberto 1"
 check "no old separator (U+2B1D)" "$(grep -rl $'\u2b1d' "$repository" --exclude-dir=.git --exclude-dir=node_modules --exclude-dir=test | wc -l)" 0
 
 # The theme: valid JSON with comments, valid colors, and none of the old values.
